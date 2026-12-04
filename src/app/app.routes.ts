@@ -10,7 +10,7 @@ export const APP_ROUTE: Route[] = [
     canActivate: [AuthGuard],
     canActivateChild: [() => inject(AuthGuard).canActivate()],
     children: [
-      { path: '', pathMatch: 'full', redirectTo: 'page/projects' },
+      { path: '', pathMatch: 'full', redirectTo: 'dashboard/main' },
       {
         path: 'dashboard',
         loadChildren: () =>

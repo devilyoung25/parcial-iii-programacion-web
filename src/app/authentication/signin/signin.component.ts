@@ -35,7 +35,7 @@ export class SigninComponent {
     this.error = '';
     const { username, password } = this.authForm.getRawValue();
     this.authService.login(username, password).pipe(finalize(() => this.loading = false)).subscribe({
-      next: () => void this.router.navigate(['/page/projects']),
+      next: () => void this.router.navigate(['/dashboard/main']),
       error: error => this.error = error.error?.error || 'No se pudo conectar con el servidor.',
     });
   }
